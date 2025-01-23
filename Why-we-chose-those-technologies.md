@@ -1,6 +1,4 @@
-# Python
-
-This page aims to explain why we've selected Python with FastAPI for our service. The decision is based on technical advantages, ecosystem alignment, and the "needs" of the global project. Below are the key reasons for this choice.
+# Wiki/Why we chose those technologies
 
 ## Flexibility
 
@@ -9,7 +7,8 @@ Python excels in handling data processing tasks, and its vast ecosystem offers n
 * Databases
 * APIs
 * Data manipulation
-* clouds
+* Clouds
+
 ## Type Hinting
 
 Python’s support for type hinting improves code clarity and maintainability. FastAPI builds on this feature by using type hints for:
@@ -49,3 +48,39 @@ FastAPI is built on top of Starlette and Pydantic, making it:
 * Scalable for handling high-concurrency applications
 
 This makes it a future-proof choice for our growing project requirements.
+
+## Pytest
+
+Pytest is a testing framework for Python that makes it easy to write simple and scalable test cases. It offers:
+
+* Simple syntax
+* Powerful fixtures
+* Detailed assertions
+* Plugins for extended functionality
+
+## Pipenv
+
+Pipenv is a dependency manager for Python projects. It aims to bring the best of all packaging worlds to the Python world. It provides:
+
+* Easy installation of dependencies
+* Virtual environment management
+* Simplified dependency resolution
+* Security checks for dependencies
+
+## FastAPI
+
+FastAPI is a modern, fast (high-performance), web framework for building APIs with Python 3.7+ based on standard Python type hints. It offers:
+
+* Automatic interactive API documentation
+* High performance thanks to Starlette and Pydantic
+* Easy to use and learn
+* Dependency injection system
+
+## Pydantic
+
+Pydantic is a data validation and settings management library for Python, based on type annotations. It provides:
+
+* Data validation using Python type hints
+* Serialization and deserialization
+* Settings management
+* Detailed error messages
