@@ -1,6 +1,6 @@
 # Class Diagram
 
-![Class_Diagram](https://github.com/user-attachments/assets/a9f201ee-397d-4493-9bd8-56c19a0758ed)
+![Class_Diagram](https://github.com/user-attachments/assets/e9c5654c-ba20-4142-870d-7de070f4dc0f)
 
 # Sequence Diagram
 
